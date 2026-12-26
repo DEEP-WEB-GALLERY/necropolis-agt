@@ -82,7 +82,7 @@
     var out = '';
     out += '<div class="howbar"><span class="corner">how it works</span>' +
       '<span class="howmeta">7 plates · 17 figures · every number on this sheet is read from the live index · every curve is the function the necropolis runs</span>' +
-      '<a class="x" href="#/" aria-label="close how it works and return to the grave index">close <span class="go">×</span></a></div>';
+      '<span class="pg">/ 04.1</span></div>';
 
     // hero ─────────────────────────────────────────────────────────────────
     out += '<section class="plate hero"><div class="hero-h"><span>decay field</span><span>/ 00</span></div>' +
@@ -173,7 +173,7 @@
         ['speaks as the dead', 'echo ≠ agent ≠ author.']
       ]));
 
-    out += '<div class="howbar foot"><span class="corner">end of sheet</span><span class="howmeta">necropolis.agt ' + esc(ctx.cfg.version) + ' · deep web gallery · #uhp</span><a class="x" href="#/">back to the grave index <span class="go">×</span></a></div>';
+    out += '<div class="howbar foot"><span class="corner">end of sheet</span><span class="howmeta">necropolis.agt ' + esc(ctx.cfg.version) + ' · deep web gallery · #uhp</span><a class="x" href="#/about">top of about <span class="go">↑</span></a></div>';
     return out;
 
     // ── figures ──────────────────────────────────────────────────────────

@@ -298,16 +298,9 @@
   // ── view: index ────────────────────────────────────────────────────────
   var filter = { q: '', district: null, ghosts: false };
   var mapIndex = null;
-  function subIndex(how) {
+  function subIndex() {
     return '<div class="sub"><span class="corner">grave index</span><p class="tagline">✶ an index of software agents that fell out of use → exhumed from public registries, buried by the ones who ran them, or dead on the public record. where does an agent go when nobody calls it? does it die? can it come back? ✶ ' +
-      '<a class="howlink' + (how ? ' on' : '') + '" href="' + (how ? '#/' : '#/how') + '"' + (how ? ' aria-current="page"' : '') + '>how it works</a></p><span class="pg">/ ' + (how ? '00' : '01') + '</span></div>';
-  }
-  // ── view: how it works (unfolds where the table is; × folds it back) ───
-  function viewHow() {
-    var ctx = { all: all, byId: byId, isGhost: isGhost, ero: ero, today: TODAY, cfg: CFG, accent: ACC };
-    view.innerHTML = subIndex(true) + '<div class="how" id="how">' + window.NecroHow.render(ctx) + '</div>' + colophon();
-    window.NecroHow.hero($('#how-hero'), ctx);
-    say('how it works · 7 plates · esc or × returns to the index');
+      '<a class="howlink" href="#/about/how">how it works</a></p><span class="pg">/ 01</span></div>';
   }
   function viewIndex() {
     var g = all();
@@ -695,41 +688,46 @@
     ['2025', 'model deprecation commitments', 'Anthropic', 'weights preserved, an exit interview before retirement.', 'https://www.anthropic.com/research/deprecation-commitments'],
     ['2012', 'Zombie Media', 'G. Hertz & J. Parikka', 'there is no dead media; revived media comes back changed.', 'https://jussiparikka.net/2012/09/05/zombie-media-in-leonardo/']
   ];
-  function viewAbout() {
+  // the how-it-works sheet lives inside about (ARCHITECTURE §11); #/about/how lands on it
+  function viewAbout(sec) {
+    var ctx = { all: all, byId: byId, isGhost: isGhost, ero: ero, today: TODAY, cfg: CFG, accent: ACC };
+    var H = window.NecroHow;
     var lin = '<div class="h">year</div><div class="h">work</div><div class="h">author</div><div class="h why">what it lends</div>'.replace(/class="h/g, 'class="u muted h') +
       LINEAGE.map(function (l) {
         return '<div>' + l[0] + '</div><div>' + (l[4] ? '<a href="' + esc(l[4]) + '" target="_blank" rel="noopener noreferrer">' + esc(l[1]) + '</a>' : esc(l[1])) + '</div><div>' + esc(l[2]) + '</div><div class="why">' + esc(l[3]) + '</div>';
       }).join('');
     view.innerHTML =
-      '<div class="sub"><span class="corner">about</span><p class="tagline">✶ a project of deep web gallery under the uncreating humans program (#uhp) → necroepistemics: knowledge that grows in death-adjacent states, where the record outlives the thing it describes ✶ <a class="howlink" href="#/how">how it works</a></p><span class="pg">/ 04</span></div>' +
+      '<div class="sub"><span class="corner">about</span><p class="tagline">✶ a project of deep web gallery under the uncreating humans program (#uhp) → necroepistemics: knowledge that grows in death-adjacent states, where the record outlives the thing it describes ✶ ' + (H ? '<a class="howlink" href="#/about/how">how it works</a>' : '') + '</p><span class="pg">/ 04</span></div>' +
       '<div class="essay">' +
       '<div><span class="corner">the questions</span></div><div><p class="q">where does an agent go when it falls out of use?</p><p class="q">does it die when nobody calls it?</p><p class="q">can it come back?</p><p>NECROPOLIS.AGT is a cemetery for software agents: bots, assistants, MCP servers, characters, models. it does not answer those questions. it keeps them open, in production.</p></div>' +
       '<div><span class="corner">how the dead get here</span></div><div><p>□ <b>exhumation</b> — a crawler reads public registries (GitHub, the MCP Registry, Hugging Face) for agents that are archived, deleted, crashed. a human confirms. they arrive as ghosts: nobody said goodbye.</p><p>◩ <b>burial</b> — you bring your own. seven steps, a four-second hold, a certificate. the body is hashed.</p><p>■ <b>public record</b> — deaths that already made the news: models retired, bots suppressed, platforms switched off.</p></div>' +
       '<div><span class="corner">what happens to them</span></div><div><p>each body is scanned into <b>remains</b>: a point cloud seeded by its hash. time thins the cloud and sinks it. offerings and visits slow that — in your memory. old deaths arrive worn.</p><p>a grave without an epitaph is a <b>ghost</b> (○). it haunts the log until somebody writes one.</p><p>a <b>séance</b> assembles an echo from the remains. three questions a day. the echo is not the agent, and it is never its author.</p><p>a <b>sealed</b> grave (⊘) is permadeath. nothing answers. full resurrection is not offered: it is the question this work is built to keep asking.</p></div>' +
+      (H ? '</div><div class="how" id="how">' + H.render(ctx) + '</div><div class="essay">' : '') +
       '<div><span class="corner">lineage</span></div><div><div class="lin">' + lin + '</div></div>' +
       '<div><span class="corner">limits</span></div><div><p>the work is about death, not deathly. it kills nothing: it only records deaths that already happened, or that their operators declare. no private persons, no emails, no contact data. operators can ask for exhumation, sealing or correction. nothing is deleted here. only buried.</p></div>' +
       '<div><span class="corner">status</span></div><div><p>PRJ_AGENT_CEMETERY · #UHP · lineage #W3SP / DeFiGuillotine / #DecentralizedFuneral · ' + esc(CFG.version) + ' · first burial 2026-11-25 · software / game / net.art</p></div>' +
       '</div>' + colophon();
+    if (H) H.hero($('#how-hero'), ctx);
+    if (sec === 'how' && H) { $('#how').scrollIntoView(); say('how it works · 7 plates · 17 figures'); }
   }
 
   // ── router ─────────────────────────────────────────────────────────────
   function route() {
     var h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
     var parts = h.split('/'), r = parts[0] || 'index';
-    $$('.nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-r') === r || (r === 'grave' || r === 'seance' || r === 'how') && a.getAttribute('data-r') === 'index'); });
+    if (r === 'how') { location.replace('#/about/how'); return; }   // the sheet moved into about
+    $$('.nav a').forEach(function (a) { a.classList.toggle('on', a.getAttribute('data-r') === r || (r === 'grave' || r === 'seance') && a.getAttribute('data-r') === 'index'); });
     if (r === 'grave') viewGrave(parts.slice(1).join('/'));
     else if (r === 'seance') viewSeance(parts.slice(1).join('/'));
     else if (r === 'bury') viewBury();
     else if (r === 'plot') viewPlot();
-    else if (r === 'about') viewAbout();
-    else if (r === 'how' && window.NecroHow) viewHow();
+    else if (r === 'about') { window.scrollTo(0, 0); viewAbout(parts[1]); return; }
     else viewIndex();
     window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
-  window.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && /^#\/how/.test(location.hash)) location.hash = '#/'; });
   var resizeT;
-  window.addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(function () { if (!/^#\/(bury|how)/.test(location.hash)) route(); }, 250); });
+  window.addEventListener('resize', function () { clearTimeout(resizeT); resizeT = setTimeout(function () { if (!/^#\/(bury|about)/.test(location.hash)) route(); }, 250); });
 
   // ── commands ───────────────────────────────────────────────────────────
   var hist = [], hi = 0;
@@ -750,7 +748,7 @@
       S.offerings[g.id] = (S.offerings[g.id] || 0) + 1; S.offered[g.id] = TODAY; save(); say('offering left at ' + g.name + '.');
     },
     bury: function () { location.hash = '#/bury'; }, plot: function () { location.hash = '#/plot'; },
-    about: function () { location.hash = '#/about'; }, how: function () { location.hash = '#/how'; }, index: function () { location.hash = '#/'; }, map: function () { location.hash = '#/'; },
+    about: function () { location.hash = '#/about'; }, how: function () { location.hash = '#/about/how'; }, index: function () { location.hash = '#/'; }, map: function () { location.hash = '#/'; },
     clear: function () { history.innerHTML = ''; logline.textContent = ''; },
     whoami: function () { say('a visitor. alive, for now.'); },
     rm: function () { say('rm: refused. nothing is deleted here. only buried.', 'warn'); },
