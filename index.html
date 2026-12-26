@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NECROPOLIS.AGT</title>
+  <meta name="description" content="Grave index: software agents that fell out of use. Exhumed from public registries, buried by their operators, or dead on the public record. Deep Web Gallery · #UHP.">
+  <meta name="theme-color" content="#f2eee2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23f2eee2'/%3E%3Cpath d='M7 2h2v4h3v2H9v6H7V8H4V6h3z' fill='%23141413'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@800&display=swap">
+  <link rel="stylesheet" href="css/necropolis.css">
+</head>
+<body>
+  <header class="mast">
+    <h1 class="title"><a href="#/">NECROPOLIS<span class="per">.</span>AGT</a></h1>
+    <div class="mast-right">
+      <nav class="nav" aria-label="sections">
+        <a href="#/" data-r="index">index</a><span class="wire"></span>
+        <a href="#/bury" data-r="bury">bury</a><span class="wire"></span>
+        <a href="#/plot" data-r="plot">plot</a><span class="wire"></span>
+        <a href="#/about" data-r="about">about</a><span class="wire"></span>
+        <svg class="glyph" viewBox="0 0 30 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="15" cy="9" r="3.2"/>
+          <path d="M15 0v4.5M15 13.5V18M2 9h8.5M19.5 9H28M6 2.5l5.6 4M18.4 11.5l5.6 4M6 15.5l5.6-4M18.4 6.5l5.6-4"/>
+          <path d="M28 9l2-2M28 9l2 2" />
+        </svg>
+      </nav>
+      <div class="legend" aria-label="legend">
+        <span class="corner">legend</span>
+        <span><b>■</b>= public record</span>
+        <span><b>□</b>= exhumed</span>
+        <span><b>◩</b>= hand-buried</span>
+        <span><b>●</b>= at rest &nbsp;<b>○</b>= ghost &nbsp;<b>⊘</b>= sealed</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <div class="history" id="history" role="log" aria-label="log history"></div>
+  <footer class="logbar">
+    <button class="lbl" id="log-toggle" aria-expanded="false">└ log</button>
+    <div class="line" id="logline" aria-live="polite"></div>
+    <form id="cmd" autocomplete="off"><label for="cmd-in">›</label><input id="cmd-in" spellcheck="false" placeholder="type help" aria-label="command"></form>
+  </footer>
+
+  <noscript><p style="padding:16px">NECROPOLIS.AGT needs javascript. the dead are rendered client-side.</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="data/graves.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/how.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

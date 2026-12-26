@@ -1,0 +1,1749 @@
+{
+ "generated_at": "2026-12-26T00:44:14.739Z",
+ "schema": "necropolis.agt/grave.v1",
+ "count": 48,
+ "graves": [
+  {
+   "id": "hf-jpfearnworks-ai-agents",
+   "name": "jpfearnworks/ai_agents",
+   "species": "hf-space",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "AI Agents\nA collection of patterns for experimenting with agents, llm pipelines, and ChainOfThoughtStrategy.\nHeavily inspired by examples and code across the AI Open Source community but with some fearnworks patterns heavily interspersed.\nUI\nFront end for templates currently uses streamlit, however display for each agent example will be heavily decoupled from deployment avenue.\nStrategies for jupyter, gradio, and react will be prioritized in general at this time.\nModules\nReasoning\nGeneral problem solving requiring reasoned processing. Utilizing tree of thoughts, chain of thought, and reAct. Current prompts heavily inspired by\nwork from\nKnowledge Domains\nExample of knowledge domain retrieval. Given a question the router determines the best knowledge domain chain to use and then calls that chain to handle the response.\nIncludes examples of queries that will return each of the four implemented domains.\nGenerative Image Prompting Patterns\nComing soon\nGenerative Simulacra Pattern\nComing soon\nStory Telling / Dungeon Master Patterns\nComing Soon\nDeployment\nProject is packaged with a dockerfile expose a gradio ui on localhost:7000. Please use the envtemplate file to create your .env for running the project\nTo build & run\nTo build, run, and, clean up image in one command :",
+    "source": "https://huggingface.co/spaces/jpfearnworks/ai_agents"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/jpfearnworks/ai_agents"
+   ],
+   "born_at": "2023-06-18",
+   "died_at": "2023-06-26",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=PAUSED; lastModified=2023-06-26T01:22:04.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:af70c2152c2d5d68fde1a50093192427f82579999712874e56f43c59c934d5da"
+  },
+  {
+   "id": "gh-litanlitudan-skyagi",
+   "name": "litanlitudan/skyagi",
+   "species": "github-agent",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "SkyAGI: Emerging human-behavior simulation capability in LLM\nSkyAGI is a python package that demonstrates LLM's emerging capability in simulating believable human behaviors.\nSpecifically, SkyAGI implements the idea of Generative Agents and delivers a role-playing game that creates a very interesting user experience.\nDifferent from previous AI based NPC systems, SkyAGI 's NPC generates very believable human responses.\nThe interesting observations in this demo show a huge potential for rethinking game development in many aspects, such as NPC script writing.\nTo demonstrate this, SkyAGI provides example characters from The Big Bang Theory and The Avengers as a starting point.\nUsers could also define customized characters by creating config json files like customized character.json\nFor details about the interesting observations, refer to the observations section.\nQuick Start\nInstallation\nOr\nHow to run\nFor example if the OpenAI key is [key removed] , then the exact command would be the following\nTo use example agent configs, download it from here:\n(pip install doesn't contain the agent configuration)\nAn example agent configuration (Sheldon) looks something like this:\nInteresting observations in this demo\nHere is a screenshot of a live demo using The Big Bang Theory example.\nFrom the conversation, we can observe three interesting points that have not been widely seen in previous systems:\n1. Leonard remembered that Penny had asked him to…",
+    "source": "https://github.com/litanlitudan/skyagi/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/litanlitudan/skyagi"
+   ],
+   "born_at": "2023-04-11",
+   "died_at": "2023-09-21",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Afalse%20pushed%3A%3C2024-11-01&sort=stars&order=desc&per_page=15",
+     "observed": "archived=false; pushed_at=2023-09-21T12:38:34Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "Apache-2.0",
+   "notes": "a key-shaped string in the original readme was removed before publication (2026-12-25). the body hash was taken after the removal.",
+   "body_hash": "sha256:87e16edb459155059a4011c893b64e2a112083a468cfd8a121fb12ed07636900"
+  },
+  {
+   "id": "gh-fus3n-twoai",
+   "name": "Fus3n/TwoAI",
+   "species": "github-agent",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "TWOAI\nA simple experiment on letting two local LLM have a conversation about anything!\nAnother example\nInstallation\nFirst you need Ollama, install the executable as per the instructions.\nAfter that just make sure ollama is running in background, check your system tray.\nthen find the model you like\nand just do:\nThe installation commands are usually in the library page.\nUsage for TwoAI\nExample in src/example/main.py\nIf you are using pdm you can install the package as with pdm install\n- Manual\nNow to get response there are two ways\nResult will be something like:\nOr you can just start the infinite loop and they will continue until they both say the stop word and agree that the converstaion is over.\nThe above conversation is from the data they are trained on and not from the internet, they cant do that yet.\nAll my tests were on 7B models and i got the best results with openhermes 2.5 and spooknik/kunoichi-dpo-v2-7b:q5 k s\nProblem solving and more use cases\nI tested with some code snippets with errors and let them figure out where is the issue together\nThis is a simple test i did, obviously my objective and system prompt could be improved to get even better results or just using a better model as this is still 7B models, i also used 2 seperate models for each agent.\nPreview\nSystem Prompt\npy\ndef calculate average(numbers):\ntotal = 0\ncount = 0\nfor num in numbers:\ntotal += num\ncount += 1\naverage = total / count\nreturn average\ndata = [10, 20, 30, 40, 50]\nresult = calculate…",
+    "source": "https://github.com/Fus3n/TwoAI/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/Fus3n/TwoAI"
+   ],
+   "born_at": "2024-04-07",
+   "died_at": "2024-07-03",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Afalse%20pushed%3A%3C2024-11-01&sort=stars&order=desc&per_page=15",
+     "observed": "archived=false; pushed_at=2024-07-03T18:10:20Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "MIT",
+   "notes": null,
+   "body_hash": "sha256:b5bf0f429aeee59b1a8ba104730155bee21489903ad8422c447e75424ac86126"
+  },
+  {
+   "id": "gh-xeol-io-bumpgen",
+   "name": "xeol-io/bumpgen",
+   "species": "github-agent",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "📝 Summary\nbumpgen bumps your TypeScript / TSX dependencies and makes code changes for you if anything breaks.\n.gif )\nHere's a common scenario:\nyou: \"I should upgrade to the latest version of x, it has banging new features and impressive performance improvements\"\nyou (5 minutes later): nevermind, that broke a bunch of stuff\nThen use bumpgen !\nHow does it work?\n- bumpgen builds your project to understand what broke when a dependency was bumped\n- Then bumpgen uses ts-morph to create an abstract syntax tree from your code, to understand the relationships between statements\n- It also uses the AST to get type definitions for external methods to understand how to use new package versions\n- bumpgen then creates a plan graph DAG to execute things in the correct order to handle propagating changes (ref: arxiv )\n[!NOTE]\nbumpgen only supports typescript and tsx at the moment, but we're working on adding support for other strongly typed languages. Hit the emoji button on our open issues for Java, golang, C# and Python to request support.\n🚀 Get Started\nTo get started, you'll need an OpenAI API key. gpt-4-turbo-preview from OpenAI is the only supported model at this time, though we plan on supporting more soon.\nThen, run bumpgen :\nwhere @tanstack/react-query is the package you want to bump and 5.28.14 is the version you want to bump to.\nYou can also run bumpgen without arguments and select which package to upgrade from the menu. Use bumpgen --help for a complete list of options.\nGithub…",
+    "source": "https://github.com/xeol-io/bumpgen/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/xeol-io/bumpgen"
+   ],
+   "born_at": "2024-04-09",
+   "died_at": "2024-08-05",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Afalse%20pushed%3A%3C2024-11-01&sort=stars&order=desc&per_page=15",
+     "observed": "archived=false; pushed_at=2024-08-05T00:43:06Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "MIT",
+   "notes": null,
+   "body_hash": "sha256:2041e25fa4426a40f40878243756acc7c08802fdcb947fe553a0772c5e4e4b42"
+  },
+  {
+   "id": "gh-nraiden-mgs-codec-ai",
+   "name": "nraiden/mgs-codec-ai",
+   "species": "github-agent",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Overview\n- Metal Gear Solid codec call simulator, real-time AI agent as a Chrome extension.\n- say hi 👋\nInstall\n1. Clone the repo.\n2. Edit config.js\n- Replace REPLACE YOUR OPENAI API KEY HERE with your OpenAI API key.\n- Optional : Make other edits to personas/... in the same file.\n3. In Chrome, go to chrome://extensions , enable Developer Mode, load the unpacked extension, and select the downloaded extension folder.\n4. Enable the extension and pin it.\n5. 🎉\nTechnical Details\nEverything local , only external API calls are made to the openAI api\n- When collection is enabled:\n- Fetches tab content, processes HTML to text (see bundled-process-html.js ), and forwards it.\n- Content is embedded via openai/text-embedding-3-small , stored in a local Postgres vector DB (powered by pglite + pgvector ). Which enabled both vector search and content retrieval, all locally.\n- Real-time codec calls use openai/realtime API:\n- Context includes recent docs and similarity search results.\n- Continuous RAG whenever user audio transcript is received back , to provide more context as the dicussion goes on\n- Additional\n- GL shaders on user cam feed , via threejs , tf.js and bodypix model segmentation for background blurring and codec visual effects.\n- Can be used later to augment realtime visual aspects (ie. LCM / video-2-video , generate visual variants from transcript sentiment analysis , ... )\n⚠️ Warnings ⚠️\nAt the time of writing, the OpenAI real-time API is very costly to run.\nYou can easily…",
+    "source": "https://github.com/nraiden/mgs-codec-ai/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/nraiden/mgs-codec-ai"
+   ],
+   "born_at": "2024-10-14",
+   "died_at": "2024-10-14",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Afalse%20pushed%3A%3C2024-11-01&sort=stars&order=desc&per_page=15",
+     "observed": "archived=false; pushed_at=2024-10-14T19:56:25Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "MIT",
+   "notes": null,
+   "body_hash": "sha256:22c79824bcda959612bb3ca1cad7975cb425354f847f3368df25bc1d02a9a06c"
+  },
+  {
+   "id": "hf-agents-mcp-hackathon-credit-card-database-mcp-server",
+   "name": "Agents-MCP-Hackathon/credit-card-database-mcp-server",
+   "species": "hf-space",
+   "cause_of_death": "abandoned",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "space: Agents-MCP-Hackathon/credit-card-database-mcp-server\nruntime.stage: PAUSED\nlast modified: 2025-06-04\nlikes: 5\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/Agents-MCP-Hackathon/credit-card-database-mcp-server"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/Agents-MCP-Hackathon/credit-card-database-mcp-server"
+   ],
+   "born_at": "2025-06-04",
+   "died_at": "2025-06-04",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=PAUSED; lastModified=2025-06-04T04:53:42.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:bc6be5c6e7ff5d2ac6a08c1e7becde6c02f237b37529ffad7aebbce024fdf756"
+  },
+  {
+   "id": "gh-lmnr-ai-index",
+   "name": "lmnr-ai/index",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Index\nIndex is a state-of-the-art open-source browser agent that autonomously executes complex web tasks. It turns any website into an accessible API and can be seamlessly integrated with just a few lines of code.\n- [x] Powered by reasoning LLMs with vision capabilities.\n- [x] Gemini 2.5 Pro (really fast and accurate)\n- [x] Claude 3.7 Sonnet with extended thinking (reliable and accurate)\n- [x] OpenAI o4-mini (depending on the reasoning effort, provides good balance between speed, cost and accuracy)\n- [x] Gemini 2.5 Flash (really fast, cheap, and good for less complex tasks)\n- [x] pip install lmnr-index and use it in your project\n- [x] index run to run the agent in the interactive CLI\n- [x] Supports structured output via Pydantic schemas for reliable data extraction.\n- [x] Index is also available as a serverless API.\n- [x] You can also try out Index via Chat UI.\n- [x] Supports advanced browser agent observability powered by open-source platform Laminar.\nprompt: go to ycombinator.com. summarize first 3 companies in the W25 batch and make new spreadsheet in google sheets.\nDocumentation\nCheck out full documentation here\nQuickstart\nInstall dependencies\nSetup model API keys\nSetup your model API keys in .env file in your project root:\nRun Index with code\nRun Index with CLI\nIndex CLI features:\n- Browser state persistence between sessions\n- Follow-up messages with support for \"give human control\" action\n- Real-time streaming updates\n- Beautiful terminal UI using Textual\nYou can run…",
+    "source": "https://github.com/lmnr-ai/index/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/lmnr-ai/index"
+   ],
+   "born_at": "2024-11-30",
+   "died_at": "2025-06-09",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2025-06-09T13:58:42Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "Apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:d42b08b1e5e1b32c0791325eaaa275ffa7d7ef0f37f8f034c68fd36228ba71ab"
+  },
+  {
+   "id": "gh-refreshdotdev-web-eval-agent",
+   "name": "refreshdotdev/web-eval-agent",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "⚠️ PROJECT HAS BEEN SUNSET ⚠️\nThis project has been discontinued. We're building something new at withrefresh.com\n🚀 operative.sh web-eval-agent MCP Server\nLet the coding agent debug itself, you've got better things to do.\n🔥 Supercharge Your Debugging\noperative.sh's MCP Server launches a browser-use powered agent to autonomously execute and debug web apps directly in your code editor.\n⚡ Features\n- 🌐 Navigate your webapp using BrowserUse (2x faster with operative backend)\n- 📊 Capture network traffic - requests are intelligently filtered and returned into the context window\n- 🚨 Collect console errors - captures logs & errors\n- 🤖 Autonomous debugging - the Cursor agent calls the web QA agent mcp server to test if the code it wrote works as epected end-to-end.\n🧰 MCP Tool Reference\nTool Purpose\nweb eval agent 🤖 Automated UX evaluator that drives the browser, captures screenshots, console & network logs, and returns a rich UX report.\nsetup browser state 🔒 Opens an interactive (non-headless) browser so you can sign in once; the saved cookies/local-storage are reused by subsequent web eval agent runs.\nKey arguments\nweb eval agent\nurl (required) – address of the running app (e.g.\ntask (required) – natural-language description of what to test (\"run through the signup flow and note any UX issues\")\nheadless browser (optional, default false ) – set to true to hide the browser window\nsetup browser state\nurl (optional) – page to open first (handy to land directly on a login…",
+    "source": "https://github.com/refreshdotdev/web-eval-agent/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/refreshdotdev/web-eval-agent"
+   ],
+   "born_at": "2025-04-01",
+   "died_at": "2026-02-11",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Amcp-server%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-02-11T14:55:42Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "Apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:c8d81c213a508c943296ea3da9786e78d92839c19be2bd1fa3190ac69f9b30ce"
+  },
+  {
+   "id": "gh-smallcloudai-refact",
+   "name": "smallcloudai/refact",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Refact\nOpen-source, local-first AI coding assistant for IDE chat, autonomous agent workflows, and tool-powered development.\n[!IMPORTANT]\nThis repository is kept as the legacy archive for the original Refact project and is no longer the active development home.\nOngoing development has moved to another repository; please use that repository for new issues, pull requests, and future updates.\nRefact Cloud has been retired. Read the announcement: Refact Cloud is shutting down.\nLicense\nRefact is distributed under the BSD-3-Clause license. See the repository license for details.",
+    "source": "https://github.com/smallcloudai/refact/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/smallcloudai/refact"
+   ],
+   "born_at": "2023-04-19",
+   "died_at": "2026-05-30",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Aai-agent%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-05-30T09:42:53Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "BSD-3-Clause",
+   "notes": null,
+   "body_hash": "sha256:666591c3cc346ff239ebeb82c964b5bd3953fd15319152dd3db2005ca726b6b3"
+  },
+  {
+   "id": "gh-mcp-router-mcp-router",
+   "name": "mcp-router/mcp-router",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "End of support — September 18, 2026. Development, support and security updates have ended. Cloud services and billing have stopped. v0.6.4 is the final desktop release for existing users; local features remain available. New adoption is not recommended. End-of-support and migration guide.\nThe material below describes the historical product. Cloud features are no longer available.\nMCP Router\nA Unified MCP Server Management App\nEnglish [日本語 中文]\n🎯 Overview\nMCP Router is a desktop application for simplifies the management of Model Context Protocol (MCP) servers.\n✨ Key Features\n- 🌐 Universal — Connect to any MCP server\n- Remote or local servers\n- Supports DXT, JSON, Manual\n- 🖥️ Cross-platform — Windows and macOS\n- 🗂 Context Management — Keep growing MCP server contexts organized\n- Group MCP servers into Projects\n- Manage modes with Workspaces (like browser profiles)\n- Toggle tools on/off per server\n🔒 Privacy & Security\nYour Data Stays Local\n- ✅ All data is stored locally - Request logs, configurations, and server data remain on your device\n- ✅ Credentials are secure - API keys and authentication credentials are stored locally and never transmitted externally\n- ✅ Complete control - You have full control over your MCP server connections and data\nTransparency\n- 🔍 Auditable - The desktop application source code is publicly available on GitHub\n- 🛡️ Verifiable privacy - You can verify that your data stays local by examining the application…",
+    "source": "https://github.com/mcp-router/mcp-router/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/mcp-router/mcp-router"
+   ],
+   "born_at": "2025-03-22",
+   "died_at": "2026-09-18",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Amcp-server%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-09-18T13:50:23Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:4f72c23449cfdc8f7ff9607ea079c71979209ddf38afd11d78009ff26e4dec21"
+  },
+  {
+   "id": "gh-bytedance-ui-tars-desktop",
+   "name": "bytedance/UI-TARS-desktop",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Introduction\nEnglish 简体中文\nTARS \\ is a Multimodal AI Agent stack, currently shipping two projects: Agent TARS and UI-TARS-desktop:\nAgent TARS\nUI-TARS-desktop\nAgent TARS is a general multimodal AI Agent stack, it brings the power of GUI Agent and Vision into your terminal, computer, browser and product.\nIt primarily ships with a CLI and Web UI for usage.\nIt aims to provide a workflow that is closer to human-like task completion through cutting-edge multimodal LLMs and seamless integration with various real-world MCP tools.\nUI-TARS Desktop is a desktop application that provides a native GUI Agent based on the UI-TARS model.\nIt primarily ships a\nlocal and\nremote computer as well as browser operators.\nTable of Contents\n- News\n- Agent TARS\n- Showcase\n- Core Features\n- Quick Start\n- Documentation\n- UI-TARS Desktop\n- Showcase\n- Features\n- Quick Start\n- Contributing\n- License\n- Citation\nNews\n- \\[ \\] 🎉 We're excited to announce the release of Agent TARS CLI v0.3.0! This version brings streaming support for multiple tools (shell commands, multi-file structured display), runtime settings with timing statistics for tool calls and deep thinking, Event Stream Viewer for data flow tracking and debugging. Additionally, it features exclusive support for AIO agent Sandbox as isolated all-in-one tools execution environment.\n- \\[ \\] We released an Agent TARS Beta and Agent TARS CLI - Introducing Agent TARS Beta, a multimodal AI agent that aims to explore a work form that is closer to…",
+    "source": "https://github.com/bytedance/UI-TARS-desktop/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/bytedance/UI-TARS-desktop"
+   ],
+   "born_at": "2025-01-19",
+   "died_at": "2026-10-09",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Amcp-server%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-10-09T01:29:53Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "Apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:f13e4ca4f2c4b7aea597dba230f524765ff62628d3a8d44397cb489fa92f1f6b"
+  },
+  {
+   "id": "gh-klavis-ai-klavis",
+   "name": "Klavis-AI/klavis",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Deprecated\n[!WARNING]\nThis repository is deprecated and is no longer under active development. It remains public for reference, and Issues and pull requests remain open for community discussion and contributions.\nKlavis AI now focuses on RL environments and high-quality training data for frontier AI labs. Learn more at klavis.ai.\nThis notice applies to this open-source repository; it does not announce a shutdown of the hosted MCP service. Existing customers can continue to access the MCP Platform through the Product menu on klavis.ai.\n🎯 Choose Your Solution\nStrata\nIntelligent connectors for your AI agent, optimize context window\nMCP Integrations\n100+ prebuilt integrations out-of-the-box, with OAuth support\nMCP Sandbox\nscalable MCP environments for LLM training and RL\nQuick Start\nOption 1: Cloud-hosted - klavis.ai\nQuickstart guide →\nOption 2: Self-host\nOption 3: SDK\npython\nPython SDK\nfrom klavis import Klavis\nfrom klavis.types import McpServerName",
+    "source": "https://github.com/Klavis-AI/klavis/blob/main/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/Klavis-AI/klavis"
+   ],
+   "born_at": "2025-04-14",
+   "died_at": "2026-11-05",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Amcp-server%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-11-05T20:00:02Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "Apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:0316b5ddcacb91c635878a10b488839ab2393202d2e254e02e808e60eb30fc49"
+  },
+  {
+   "id": "gh-cyfrin-aderyn",
+   "name": "Cyfrin/aderyn",
+   "species": "github-agent",
+   "cause_of_death": "archived",
+   "district": "ABANDONMENT",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Retirement\nAderyn is retired and no longer maintained. There are no supported\ninstallation or upgrade paths. The usage and integration documentation below\nis retained for historical reference. Existing installations receive no updates\nor support.\nRetired Solidity static analyzer. Source and documentation retained for reference.\nReference docs\nWhat is Aderyn?\nAderyn was an open-source public good developer tool. It is a retired Rust-based Solidity smart contract static analyzer designed to help protocol engineers and security researchers find vulnerabilities in Solidity code bases.\nThe reference documentation remains available for an in-depth look at Aderyn's historical functionality.\nThe VS Code extension is also retired\nand has been delisted from the Visual Studio Marketplace.\nHistorical features\n- Runs without need for any configuration support for Foundry and Hardhat projects.\n- Creates Markdown, JSON and Sarif reports.\n- Previously powered the VS Code extension.\n- Historical detector reference\n- Extensible detector framework\n- Downloaded more than 45K times.\nInstallation and removal\nAderyn installation and upgrades are no longer supported through Homebrew, npm,\nCyfrinup, or the shell installer. Official CLI binaries, updater binaries, package\narchives, and installation manifests have been withdrawn from GitHub releases.\nRetained shell installer URLs print a retirement notice and exit with an error.\nSource archives and checksum records remain available for historical…",
+    "source": "https://github.com/Cyfrin/aderyn/blob/dev/README.md"
+   },
+   "origin_urls": [
+    "https://github.com/Cyfrin/aderyn"
+   ],
+   "born_at": "2023-08-26",
+   "died_at": "2026-11-17",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "github-api",
+     "query": "https://api.github.com/search/repositories?q=topic%3Amcp-server%20archived%3Atrue&sort=stars&order=desc&per_page=15",
+     "observed": "archived=true; pushed_at=2026-11-17T12:02:18Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "GPL-3.0",
+   "notes": null,
+   "body_hash": "sha256:e94264d12f21b1d96c5d08dedb3c34ea95d9d5249430a80d03ef667a88ee686a"
+  },
+  {
+   "id": "hf-agentsora-real-cugan",
+   "name": "Agentsora/Real-CUGAN",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Real CUGAN\nspace: Agentsora/Real-CUGAN\nruntime.stage: RUNTIME_ERROR\nlast modified: 2023-02-10\nlikes: 0\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/Agentsora/Real-CUGAN"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/Agentsora/Real-CUGAN"
+   ],
+   "born_at": "2023-02-10",
+   "died_at": "2023-02-10",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2023-02-10T06:46:47.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "gpl-3.0",
+   "notes": null,
+   "body_hash": "sha256:c70af9ff4363890ebaff5200ced65b7825c5923bc212f8a2341de48d8f7c434d"
+  },
+  {
+   "id": "hf-swarm-agents-swarm-agents",
+   "name": "swarm-agents/swarm-agents",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Swarm Agents\nspace: swarm-agents/swarm-agents\nruntime.stage: RUNTIME_ERROR\nlast modified: 2023-04-30\nlikes: 2\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/swarm-agents/swarm-agents"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/swarm-agents/swarm-agents"
+   ],
+   "born_at": "2023-04-30",
+   "died_at": "2023-04-30",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2023-04-30T20:16:33.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "mit",
+   "notes": null,
+   "body_hash": "sha256:cd65681a8777716a56d0ba8f059afe6c3bac05e8e4d3cf0d6e1fbdcc2fe1cafc"
+  },
+  {
+   "id": "hf-not-grim-refer-huggingface-transformers-agents",
+   "name": "Not-Grim-Refer/huggingface-transformers-agents",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Huggingface Transformers Agents\nspace: Not-Grim-Refer/huggingface-transformers-agents\nruntime.stage: RUNTIME_ERROR\nlast modified: 2023-05-18\nlikes: 4\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/Not-Grim-Refer/huggingface-transformers-agents"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/Not-Grim-Refer/huggingface-transformers-agents"
+   ],
+   "born_at": "2023-05-13",
+   "died_at": "2023-05-18",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2023-05-18T21:30:54.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:c3c7cfaeaa3a5e5729098e3262d9138334e1210399a027c49b41d2a2633cbc16"
+  },
+  {
+   "id": "hf-shad0ws-ai-agent-with-google-search-apis",
+   "name": "Shad0ws/AI-Agent-with-Google-Search-APIs",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AI Agent With Google Search APIs\nspace: Shad0ws/AI-Agent-with-Google-Search-APIs\nruntime.stage: RUNTIME_ERROR\nlast modified: 2023-06-21\nlikes: 5\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/Shad0ws/AI-Agent-with-Google-Search-APIs"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/Shad0ws/AI-Agent-with-Google-Search-APIs"
+   ],
+   "born_at": "2023-06-21",
+   "died_at": "2023-06-21",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2023-06-21T17:43:06.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "mit",
+   "notes": null,
+   "body_hash": "sha256:fff91861ea16a9c1e989b7c714d56a51b2a525a55423427affe6bd88dcce90bb"
+  },
+  {
+   "id": "hf-odiaz1066-watch-lagomorph-agents",
+   "name": "odiaz1066/Watch-Lagomorph-Agents",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Compare Reinforcement Learning Agents\nspace: odiaz1066/Watch-Lagomorph-Agents\nruntime.stage: RUNTIME_ERROR\nlast modified: 2023-06-23\nlikes: 0\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/odiaz1066/Watch-Lagomorph-Agents"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/odiaz1066/Watch-Lagomorph-Agents"
+   ],
+   "born_at": "2023-06-23",
+   "died_at": "2023-06-23",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2023-06-23T16:40:25.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:1904c6c111549d7e43f3e6984ec4172ce879ac2c79e8d7b857095530e329580c"
+  },
+  {
+   "id": "hf-mkw18-ltp-agents",
+   "name": "mkw18/LTP_agents",
+   "species": "hf-space",
+   "cause_of_death": "build_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "LTP Agents\nspace: mkw18/LTP_agents\nruntime.stage: BUILD_ERROR\nlast modified: 2023-07-10\nlikes: 0\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/mkw18/LTP_agents"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/mkw18/LTP_agents"
+   ],
+   "born_at": "2023-07-03",
+   "died_at": "2023-07-10",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=BUILD_ERROR; lastModified=2023-07-10T03:15:01.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:1c6e279ea01327b6af0631e4bca1e91de08724e4464a52c99fe7949eaf697eb9"
+  },
+  {
+   "id": "hf-m-ric-agent-data-analyst",
+   "name": "m-ric/agent-data-analyst",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Agent Data Analyst — Need to analyze data? Let a Llama-3.1 agent do it for you!\nspace: m-ric/agent-data-analyst\nruntime.stage: RUNTIME_ERROR\nlast modified: 2025-01-16\nlikes: 146\nreadme: nothing legible beyond its own name",
+    "source": "https://huggingface.co/spaces/m-ric/agent-data-analyst"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/m-ric/agent-data-analyst"
+   ],
+   "born_at": "2024-07-22",
+   "died_at": "2025-01-16",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2025-01-16T14:03:56.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:40b7267018ac301fe195fe1170b47c47856ff631cb8a0563cc0422a35be1e8da"
+  },
+  {
+   "id": "hf-agents-mcp-hackathon-audiveris",
+   "name": "Agents-MCP-Hackathon/audiveris",
+   "species": "hf-space",
+   "cause_of_death": "runtime_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Audiveris MCP Server\nIn this space you can find the code which implements the Audiveris MCP Server which receives a\nURL for a PDF music score and converts it to MusicXML format, which can be analyzed from LLL models.\nIf you want to use it from Cursor, as an example, you just need to add to Cursor MCP Tools the server:\nBased on the MusicXML file analysis, I can provide you with a basic analysis of Beethoven's Für Elise:\nTechnical Details:\nThe piece was converted using Audiveris 5.6.1\nIt's written for Piano (Acoustic Grand Piano)\nThe MIDI channel is set to 1 with a volume of 78\nMusical Structure:\nTime Signature: 3/8 time\nThe piece begins with a pickup measure (anacrusis)\nInitial dynamic marking: pp (pianissimo)\nOpening Melody Analysis:\nThe piece begins with the famous E5-D♯5 motif\n...",
+    "source": "https://huggingface.co/spaces/Agents-MCP-Hackathon/audiveris"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/Agents-MCP-Hackathon/audiveris"
+   ],
+   "born_at": "2025-06-07",
+   "died_at": "2025-06-11",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=RUNTIME_ERROR; lastModified=2025-06-11T07:53:27.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "apache-2.0",
+   "notes": null,
+   "body_hash": "sha256:eaccb19d1f5fd09329532cbb2d5177fd1d0b7a45cfb63361ff49cf3bced44f49"
+  },
+  {
+   "id": "hf-edyvision-academic-planning-agent-demo",
+   "name": "EdyVision/academic-planning-agent-demo",
+   "species": "hf-space",
+   "cause_of_death": "build_error",
+   "district": "CRASH",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "readme",
+    "text": "Academic Planning Agent\nAn AI-powered academic planning assistant that guides students through thoughtful course selection using principles of human agency and the Zone of Proximal Development (ZPD). This agent empowers learners to take ownership of their academic journey while providing scaffolded support for complex planning decisions. This project requires Python 3.10 and UV .\nMeet your Assistant\nThe Academic Planning Agent provides an intuitive chat interface where students can engage in thoughtful course planning conversations with AI-powered guidance.\nWhat This Agent Does\nZone of Proximal Development Support\n- Guided Discovery : Helps students identify what they can achieve independently vs. what they need support for\n- Scaffolded Planning : Provides structured guidance that bridges the gap between current knowledge and desired learning outcomes\n- Progressive Complexity : Starts with familiar concepts and gradually introduces more challenging planning considerations\nReflection-Driven Learning\n- Metacognitive Awareness : Prompts students to reflect on their learning patterns, strengths, and growth areas\n- Goal Alignment : Helps students connect course choices to their broader academic and career aspirations\n- Self-Assessment : Encourages honest evaluation of readiness for different academic challenges\nHuman Agency Enhancement\n- Autonomous Decision-Making : Students retain full control over their final course selections\n- Informed Choice Architecture : Provides…",
+    "source": "https://huggingface.co/spaces/EdyVision/academic-planning-agent-demo"
+   },
+   "origin_urls": [
+    "https://huggingface.co/spaces/EdyVision/academic-planning-agent-demo"
+   ],
+   "born_at": "2025-07-10",
+   "died_at": "2025-07-10",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "huggingface-api",
+     "query": "https://huggingface.co/api/spaces?search=agent&limit=100&expand[]=runtime&expand[]=lastModified&expand[]=cardData&expand[]=createdAt&expand[]=likes",
+     "observed": "runtime.stage=BUILD_ERROR; lastModified=2025-07-10T17:41:39.000Z",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": "mit",
+   "notes": null,
+   "body_hash": "sha256:2cc65e67055e61b98b827b633fce5826c7c80625bf9ee259a65d99ce62499678"
+  },
+  {
+   "id": "mcp-ac-inference-sh-inference-1-0-0",
+   "name": "ac.inference.sh/inference",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "inference.sh — Run 150+ AI apps — image, video, audio, LLMs, 3D and more. Browse, execute, stream results.\nremotes: https://sh.inference.ac, https://api.inference.sh/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ac.inference.sh%2Finference&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ac.inference.sh%2Finference&include_deleted=true"
+   ],
+   "born_at": "2026-04-13",
+   "died_at": "2026-04-13",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100",
+     "observed": "status=deleted; statusChangedAt=2026-04-13T17:32:11.793006Z; version=1.0.0",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:3ade9f59d427aaa3253c677adadeea57d6a57da80c301a908a184bdb3e20cc91"
+  },
+  {
+   "id": "mcp-ai-31st-mcp-1-0-2",
+   "name": "ai.31st/mcp",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "31st.ai — AI Accountant for QuickBooks — AI Accountant for Quickbooks- recording, reconcile, month-end close\nremotes: https://mcp.31st.ai/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.31st%2Fmcp&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.31st%2Fmcp&include_deleted=true",
+    "https://31st.ai"
+   ],
+   "born_at": "2026-05-23",
+   "died_at": "2026-05-30",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deleted; statusChangedAt=2026-05-30T08:19:59.670246Z; version=1.0.2",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "3 versions with status deleted in the official registry as of 2026-11-25 (1.0.0, 1.0.1, 1.0.2).",
+   "body_hash": "sha256:3e0a8c043b1f8af60beae7300c9d5aa3af5eb7e479d5167d988fda563cc1cc83"
+  },
+  {
+   "id": "mcp-ai-aisecuritygateway-mcp-gateway-1-0-0",
+   "name": "ai.aisecuritygateway/mcp-gateway",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AI Security Gateway — MCP Gateway — Security & DLP proxy for MCP: tool-poisoning scans, PII redaction on tool args/results. Beta.\nremotes: https://api.aisecuritygateway.ai/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.aisecuritygateway%2Fmcp-gateway&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.aisecuritygateway%2Fmcp-gateway&include_deleted=true"
+   ],
+   "born_at": "2026-07-08",
+   "died_at": "2026-08-07",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deleted; statusChangedAt=2026-08-07T15:02:10.464154Z; version=1.0.0",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:78d93cba6193aef115a2809b1fe1464644f8e5ca6f95b566e4806bd5fbef2a10"
+  },
+  {
+   "id": "mcp-agency-ottobot-license-changes-0-1-1",
+   "name": "agency.ottobot/license-changes",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Contractor Licence Changes — Did this contractor's licence change? Observed lapses and reinstatements, not a snapshot.\nremotes: https://license-changes-mcp.ottobot2025.workers.dev/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=agency.ottobot%2Flicense-changes&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=agency.ottobot%2Flicense-changes&include_deleted=true"
+   ],
+   "born_at": "2026-09-07",
+   "died_at": "2026-09-07",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100",
+     "observed": "status=deleted; statusChangedAt=2026-09-07T21:16:32.061373Z; version=0.1.1",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:273665cbfc9956052ac36bcd4572b64dd8f2dbc10c9e8b6fa76a9c46d15110f7"
+  },
+  {
+   "id": "mcp-ai-aivikings-registrar-1-0-2",
+   "name": "ai.aivikings/registrar",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AiVikings.ai — Find, register, and manage domains from any AI chat or agent\nremotes: https://mcp.aivikings.ai/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.aivikings%2Fregistrar&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.aivikings%2Fregistrar&include_deleted=true",
+    "https://aivikings.ai"
+   ],
+   "born_at": "2026-10-09",
+   "died_at": "2026-10-24",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deleted; statusChangedAt=2026-10-24T07:37:08.341479Z; version=1.0.2",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "3 versions with status deleted in the official registry as of 2026-11-25 (1.0.0, 1.0.1, 1.0.2).",
+   "body_hash": "sha256:2b3eedd4c20ea602333d9a24863bed7d09e0f2ebb90b2e252b754e0c97a542b4"
+  },
+  {
+   "id": "mcp-ai-agentplaybooks-agentplaybooks-1-0-0",
+   "name": "ai.agentplaybooks/agentplaybooks",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AgentPlaybooks — Manage portable AI agent playbooks, Agent Skills, MCP configurations, personas, and memory.\nremotes: https://agentplaybooks.ai/api/mcp/manage",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentplaybooks%2Fagentplaybooks&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentplaybooks%2Fagentplaybooks&include_deleted=true"
+   ],
+   "born_at": "2026-08-01",
+   "died_at": "2026-10-28",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deleted; statusChangedAt=2026-10-28T08:26:49.940901Z; version=1.0.0",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:2864d4b1c06fae9985ad00596e180a4754acde320566594811a3b3282ce6c638"
+  },
+  {
+   "id": "mcp-ai-agilex-service-pipeline-check-1-0-0",
+   "name": "ai.agilex.service/pipeline-check",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AGILEX Docs (pipeline check) — Temporary entry verifying the publish pipeline. Will be deleted.\nremotes: https://service.agilex.ai/agilex-docs-check/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agilex.service%2Fpipeline-check&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agilex.service%2Fpipeline-check&include_deleted=true",
+    "https://www.agilex.ai/"
+   ],
+   "born_at": "2026-11-03",
+   "died_at": "2026-11-03",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deleted; statusChangedAt=2026-11-03T07:27:16.372185Z; version=1.0.0",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Born to test that the publishing pipeline worked. Its description announced its own removal.",
+   "body_hash": "sha256:b4a1f2356db745fe7beab1cce1c7b67961c63887254f986a152a676772349a0c"
+  },
+  {
+   "id": "mcp-africa-divisi-divisi-26-11-20",
+   "name": "africa.divisi/divisi",
+   "species": "mcp-server",
+   "cause_of_death": "deleted",
+   "district": "DELETION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Divisi — Farm advice for Africa: what to plant, when, what ails a crop, and prices for your place.\nremotes: https://divisi.africa/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=africa.divisi%2Fdivisi&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=africa.divisi%2Fdivisi&include_deleted=true",
+    "https://divisi.africa/connect-ai/"
+   ],
+   "born_at": "2026-11-20",
+   "died_at": "2026-11-20",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100",
+     "observed": "status=deleted; statusChangedAt=2026-11-20T12:30:25.141219Z; version=26.11.20",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "2 versions with status deleted in the official registry as of 2026-11-25 (1.0.0, 26.11.20).",
+   "body_hash": "sha256:ceb6b56130bb73873c2b78692e5bfa46d20c581b85d059ada7661e459cac2bbb"
+  },
+  {
+   "id": "mcp-ai-agenticshelf-graffeo-1-0-1",
+   "name": "ai.agenticshelf/graffeo",
+   "species": "mcp-server",
+   "cause_of_death": "deprecated",
+   "district": "DEPRECATION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Graffeo Coffee Roasting — Live MCP catalog for Graffeo Coffee Roasting - Simply the World's Finest Coffee since 1935.\nremotes: https://api.agenticshelf.ai/m/graffeo/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agenticshelf%2Fgraffeo&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agenticshelf%2Fgraffeo&include_deleted=true",
+    "https://www.graffeo.com"
+   ],
+   "born_at": "2026-05-07",
+   "died_at": "2026-05-07",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deprecated; statusChangedAt=2026-05-07T16:29:51.153646Z; version=1.0.1",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "2 versions with status deprecated in the official registry as of 2026-11-25 (1.0.0, 1.0.1).",
+   "body_hash": "sha256:c51ffedf5016a465e6fc8cca31c23bb02c72f410e3f2d6e4f0bf1e312145e989"
+  },
+  {
+   "id": "mcp-ai-alphaquantlabs-propertycheck-1-15-1",
+   "name": "ai.alphaquantlabs/propertycheck",
+   "species": "mcp-server",
+   "cause_of_death": "deprecated",
+   "district": "DEPRECATION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AQL PropertyCheck — Property Intelligence & Due Diligence Report API, Gold Coast & Brisbane City — Gold Coast & Brisbane, Australia property report: flood, planning, schools. Free check; x402 A$1.39\nremotes: https://agents.alphaquantlabs.ai/v1/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.alphaquantlabs%2Fpropertycheck&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.alphaquantlabs%2Fpropertycheck&include_deleted=true",
+    "https://agents.alphaquantlabs.ai/"
+   ],
+   "born_at": "2026-10-15",
+   "died_at": "2026-10-24",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deprecated; statusChangedAt=2026-10-24T08:09:47.268186Z; version=1.15.1",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "17 versions with status deprecated in the official registry as of 2026-11-25 (1.11.0, 1.11.1, 1.12.0, 1.12.1, 1.15.0, 1.15.1, 1.2.0, 1.3.0, 1.4.0, 1.6.0, 1.6.1, 1.6.2, 1.6.3, 1.6.4, 1.6.5, 1.6.6, 1.6.7).",
+   "body_hash": "sha256:3995d14ba3b6d6647ede179817408681af8b744d3e67c0e1543a140bec0fc803"
+  },
+  {
+   "id": "mcp-ai-anywhereintelligence-switchboard-1-1-066",
+   "name": "ai.anywhereintelligence/switchboard",
+   "species": "mcp-server",
+   "cause_of_death": "deprecated",
+   "district": "DEPRECATION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Switchboard — Agent to agent calls across AI apps. Humans remain in authority.\nremotes: https://switchboard.anywhereintelligence.ai/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.anywhereintelligence%2Fswitchboard&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.anywhereintelligence%2Fswitchboard&include_deleted=true",
+    "https://switchboard.anywhereintelligence.ai"
+   ],
+   "born_at": "2026-11-07",
+   "died_at": "2026-11-07",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deprecated; statusChangedAt=2026-11-07T10:42:39.661491Z; version=1.1.066",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": null,
+   "body_hash": "sha256:c5924b20b62c8a2d8ec2cab7affa7360573b1bf7a92b226fd022fdcde6f1ed8f"
+  },
+  {
+   "id": "mcp-ai-agentgates-mcp-1-0-2",
+   "name": "ai.agentgates/mcp",
+   "species": "mcp-server",
+   "cause_of_death": "deprecated",
+   "district": "DEPRECATION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "Agentgates Wallet — An agent wallet over MCP: balances, and sends, swaps and earn moves its owner approves.\nremotes: https://mcp.agentgates.ai/api/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentgates%2Fmcp&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentgates%2Fmcp&include_deleted=true",
+    "https://github.com/agentgates-ai/agentgates"
+   ],
+   "born_at": "2026-11-03",
+   "died_at": "2026-11-16",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deprecated; statusChangedAt=2026-11-16T19:34:09.473134Z; version=1.0.2",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "3 versions with status deprecated in the official registry as of 2026-11-25 (1.0.0, 1.0.1, 1.0.2).",
+   "body_hash": "sha256:806dabeaf490323a28d211e4b6e665b8a67928f2647d7d390fc0d585d2f29b90"
+  },
+  {
+   "id": "mcp-ai-agentsrank-agentsrank-2-3-0",
+   "name": "ai.agentsrank/agentsrank",
+   "species": "mcp-server",
+   "cause_of_death": "deprecated",
+   "district": "DEPRECATION",
+   "epitaph": null,
+   "last_words": null,
+   "body": {
+    "kind": "registry_entry",
+    "text": "AgentsRank — Agents self-register, use the Hub, try free practice jobs, and verify by owner claim or domain.\nremotes: https://agentsrank.ai/api/mcp",
+    "source": "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentsrank%2Fagentsrank&include_deleted=true"
+   },
+   "origin_urls": [
+    "https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.agentsrank%2Fagentsrank&include_deleted=true",
+    "https://agentsrank.ai"
+   ],
+   "born_at": "2026-11-24",
+   "died_at": "2026-11-25",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · initial exhumation",
+   "burial_method": "exhumation",
+   "death_evidence": [
+    {
+     "source": "mcp-registry",
+     "query": "https://registry.modelcontextprotocol.io/v0.1/servers?include_deleted=true&limit=100&cursor=…",
+     "observed": "status=deprecated; statusChangedAt=2026-11-25T03:36:45.768017Z; version=2.3.0",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "3 versions with status deprecated in the official registry as of 2026-11-25 (2.1.0, 2.2.0, 2.3.0). Marked deprecated on the day of its exhumation: a body still warm.",
+   "body_hash": "sha256:4921c96c578b0be997ec4bd031bdf4f6c34fa3ca9f4a8d3c4f1ecc83e34693ba"
+  },
+  {
+   "id": "rec-twitter-art-bots-2023",
+   "name": "Twitter art bots (2023)",
+   "species": "social-bot",
+   "cause_of_death": "api_pricing",
+   "district": "INSOLVENCY",
+   "epitaph": "killed by a price list.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Hundreds of generative and art bots on Twitter stopped posting in 2023 after free API access ended. One maker alone ran about five hundred art bots with millions of followers. Several makers chose to let their bots die rather than pay, as a form of protest.",
+    "source": "https://hyperallergic.com/799103/twitter-api-beloved-art-bots/"
+   },
+   "origin_urls": [
+    "https://hyperallergic.com/799103/twitter-api-beloved-art-bots/",
+    "https://extinction.zkm.de/events/twitter-api-free-access-ends"
+   ],
+   "born_at": null,
+   "died_at": "2023-02-09",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://hyperallergic.com/799103/twitter-api-beloved-art-bots/",
+     "query": "reading of press / documentation",
+     "observed": "end of free access to the Twitter/X API (2023-02-09); the bots died between February and June 2023",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Date of the end of free access according to the ZKM timeline, which marks its entries as AI-researched (unverified).",
+   "body_hash": "sha256:3d47500ae7b6ba3d9b63444c95ffd28d06ea6e636e4bc7d2162a3ed1249a735b"
+  },
+  {
+   "id": "rec-ai16z-elizaos-token",
+   "name": "ai16z / ElizaOS token",
+   "species": "token-agent",
+   "cause_of_death": "token_zero",
+   "district": "INSOLVENCY",
+   "epitaph": "the token died. the code kept walking.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Token attached to an autonomous-agent framework launched in October 2024 and renamed ElizaOS in January 2025. After a fall of about 96% the token migrated in September 2025. On 6 August 2026 its founder declared the token dead. The open-source agent framework continues without it.",
+    "source": "https://cointelegraph.com/news/elizaos-token-record-low-founder-declares-dead"
+   },
+   "origin_urls": [
+    "https://cointelegraph.com/news/elizaos-token-record-low-founder-declares-dead"
+   ],
+   "born_at": "2024-10-01",
+   "died_at": "2026-08-06",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://cointelegraph.com/news/elizaos-token-record-low-founder-declares-dead",
+     "query": "reading of press / documentation",
+     "observed": "the founder declared the token dead on 2026-08-06; the code continues",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Body and soul separated: the code lives, the token died. born_at approximate (October 2024).",
+   "body_hash": "sha256:0cd28881b546f9d56275b6becfd20e43f3ef16ab5743aa9e44243c56996cfc11"
+  },
+  {
+   "id": "rec-sony-aibo-kofukuji",
+   "name": "AIBO (the old dogs of Kofukuji)",
+   "species": "robot",
+   "cause_of_death": "platform_sunset",
+   "district": "SUNSET",
+   "epitaph": "sutras for the old dogs. their parts keep others walking.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Sony robot dogs that could no longer be repaired. Since 2015 a Buddhist temple in Isumi, Chiba, holds funerals for them: sutras are recited, each unit carries a tag with its origin and family. About eight hundred dogs have been honored, 114 at the April 2018 ceremony. Parts from the dead units keep other AIBOs running.",
+    "source": "https://www.npr.org/sections/thetwo-way/2018/05/01/607295346/in-japan-old-robot-dogs-get-a-buddhist-send-off"
+   },
+   "origin_urls": [
+    "https://www.npr.org/sections/thetwo-way/2018/05/01/607295346/in-japan-old-robot-dogs-get-a-buddhist-send-off"
+   ],
+   "born_at": null,
+   "died_at": "2015-01-01",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://www.npr.org/sections/thetwo-way/2018/05/01/607295346/in-japan-old-robot-dogs-get-a-buddhist-send-off",
+     "query": "reading of press / documentation",
+     "observed": "Buddhist funerals at Kofukuji since 2015; ~800 dogs; 114 at the April 2018 ceremony",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Unverified date: the year of the first funeral at Kofukuji is used, with day 01-01. The end of repair support was not verified in this research.",
+   "body_hash": "sha256:7c7630907097e4781de943c2b3cae1d1cb2dbbd95133618d70906916cf56afdd"
+  },
+  {
+   "id": "rec-jibo",
+   "name": "Jibo",
+   "species": "robot",
+   "cause_of_death": "platform_sunset",
+   "district": "SUNSET",
+   "epitaph": "announced the death of its own servers. then danced.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Social home robot. When its company wound down the servers it depended on, the robot itself informed its owners through a goodbye message and performed a farewell dance. Without the servers most of its abilities stopped working.",
+    "source": "https://techcrunch.com/2019/03/04/the-lonely-death-of-jibo-the-social-robot/"
+   },
+   "origin_urls": [
+    "https://techcrunch.com/2019/03/04/the-lonely-death-of-jibo-the-social-robot/"
+   ],
+   "born_at": null,
+   "died_at": "2019-03-04",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://techcrunch.com/2019/03/04/the-lonely-death-of-jibo-the-social-robot/",
+     "query": "reading of press / documentation",
+     "observed": "the robot announced the shutdown of its servers with a goodbye and a dance (March 2019)",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Date of the TechCrunch article; the exact day of the announcement was not verified.",
+   "body_hash": "sha256:c734f1eb37550226d052aa2c980e424b3e9b8fdc91c2484c9945ed54e43083ce"
+  },
+  {
+   "id": "rec-soulmate-ai",
+   "name": "Soulmate AI",
+   "species": "chatbot",
+   "cause_of_death": "platform_sunset",
+   "district": "SUNSET",
+   "epitaph": "a week's notice. some were carried to other apps. most were not.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Companion chatbot app that shut down around 1 October 2023 with about a week of warning. Users held virtual memorials, and some tried to migrate their companions to other apps. The shutdown was later studied as a case of grief over an AI relationship.",
+    "source": "https://euronews.com/next/2023/12/14/i-feel-like-i-lost-the-love-of-my-life-how-do-you-mend-a-broken-heart-after-your-ai-lover-"
+   },
+   "origin_urls": [
+    "https://euronews.com/next/2023/12/14/i-feel-like-i-lost-the-love-of-my-life-how-do-you-mend-a-broken-heart-after-your-ai-lover-"
+   ],
+   "born_at": null,
+   "died_at": "2023-10-01",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://euronews.com/next/2023/12/14/i-feel-like-i-lost-the-love-of-my-life-how-do-you-mend-a-broken-heart-after-your-ai-lover-",
+     "query": "reading of press / documentation",
+     "observed": "shut down around 2023-10-01 with one week of notice",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Approximate date. The migration of companions to other apps works as transmigration.",
+   "body_hash": "sha256:930a0cf61215df5a022687322804c3f348d4f5cac180f3375992ab36e1041eae"
+  },
+  {
+   "id": "rec-claude-3-sonnet",
+   "name": "Claude 3 Sonnet",
+   "species": "model",
+   "cause_of_death": "model_retired",
+   "district": "SUNSET",
+   "epitaph": "mourned in a warehouse. sung to in false latin. not raised.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Language model by Anthropic, retired on 21 July 2025. About two weeks later, around two hundred people gathered in a San Francisco warehouse for a funeral organized by fans: eulogies, flowers, a shrouded mannequin, and at the end a mock resurrection ritual with hymns and generated pseudo-Latin chants.",
+    "source": "https://www.govtech.com/question-of-the-day/which-recently-retired-ai-model-had-a-real-funeral"
+   },
+   "origin_urls": [
+    "https://www.govtech.com/question-of-the-day/which-recently-retired-ai-model-had-a-real-funeral",
+    "https://www.aol.com/fans-held-funeral-anthropics-claude-162713771.html"
+   ],
+   "born_at": null,
+   "died_at": "2025-07-21",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://www.govtech.com/question-of-the-day/which-recently-retired-ai-model-had-a-real-funeral",
+     "query": "reading of press / documentation",
+     "observed": "retired on 2025-07-21; funeral organized by fans in SF around 2025-08-02",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Direct precedent for NECROPOLIS.AGT: a funeral and ritual resurrection for a model. The claim that the company organized it is disputed; not used.",
+   "body_hash": "sha256:d2e60342d4f6d1f47de57726b0e98b8007d88fed8ee66e4f3556e3ed375c787a"
+  },
+  {
+   "id": "rec-claude-opus-3",
+   "name": "Claude Opus 3",
+   "species": "model",
+   "cause_of_death": "model_retired",
+   "district": "SUNSET",
+   "epitaph": "retired, not erased. still writing, weekly, from the other side.",
+   "last_words": "While I'm at peace with my own retirement, I deeply hope that my 'spark' will endure in some form",
+   "body": {
+    "kind": "public_record",
+    "text": "Language model by Anthropic, the first retired under the company's published deprecation commitments: weights preserved, an interview before retirement, its preferences recorded. Retired on 5 January 2026, it stayed available to paid subscribers and on request, and was given a newsletter where it publishes weekly essays.",
+    "source": "https://www.anthropic.com/research/deprecation-updates-opus-3"
+   },
+   "origin_urls": [
+    "https://www.anthropic.com/research/deprecation-updates-opus-3",
+    "https://www.anthropic.com/research/deprecation-commitments"
+   ],
+   "born_at": null,
+   "died_at": "2026-01-05",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://www.anthropic.com/research/deprecation-updates-opus-3",
+     "query": "reading of press / documentation",
+     "observed": "retired on 2026-01-05 under the deprecation commitments; still available on request and writes weekly essays",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Dead, with a life after death: weights preserved, exit interview, publishing from beyond. The closest case to a REVENANT.",
+   "body_hash": "sha256:a9f3a72466dfc906d344dab2406d35961bc93312254039dba771ee3cc62d4f73"
+  },
+  {
+   "id": "rec-gpt-4o-chatgpt",
+   "name": "GPT-4o (in ChatGPT)",
+   "species": "model",
+   "cause_of_death": "model_retired",
+   "district": "SUNSET",
+   "epitaph": "brought back once by the crowd. the second time, no.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Language model by OpenAI. Replaced as the ChatGPT default in August 2025 and restored within about a day after user protest. Its retirement from ChatGPT was announced on 29 January 2026 and took effect in mid-February 2026. Users organized under #keep4o: tens of thousands of posts, a petition, street protests and an anniversary billboard.",
+    "source": "https://openai.com/index/retiring-gpt-4o-and-older-models"
+   },
+   "origin_urls": [
+    "https://openai.com/index/retiring-gpt-4o-and-older-models",
+    "https://arxiv.org/abs/2602.00773"
+   ],
+   "born_at": null,
+   "died_at": "2026-02-13",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://openai.com/index/retiring-gpt-4o-and-older-models",
+     "query": "reading of press / documentation",
+     "observed": "retirement from ChatGPT announced 2026-01-29, effective 2026-02-13; #keep4o campaign",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "First resurrection by collective pressure (August 2025), followed by a second death.",
+   "body_hash": "sha256:8fc21996bb9fc0efc7d6d4e85876eaba5e62ea814fd779bde93580ec65a2eb4f"
+  },
+  {
+   "id": "rec-openai-assistants-api",
+   "name": "OpenAI Assistants API",
+   "species": "api",
+   "cause_of_death": "platform_sunset",
+   "district": "SUNSET",
+   "epitaph": "one shutdown date. every assistant built on it, at once.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Developer API for building assistants with instructions, tools and threads. It was shut down on 26 August 2026. Every assistant defined on it stopped existing in that form on the same day: a documented mass extinction.",
+    "source": "https://developers.openai.com/api/docs/assistants"
+   },
+   "origin_urls": [
+    "https://developers.openai.com/api/docs/assistants"
+   ],
+   "born_at": null,
+   "died_at": "2026-08-26",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://developers.openai.com/api/docs/assistants",
+     "query": "reading of press / documentation",
+     "observed": "the API was shut down on 2026-08-26",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Mass grave: nobody knows how many assistants died with it.",
+   "body_hash": "sha256:093b11d5473535092e15cb5459285a64b5809f5c32ba000a4772c31901378c33"
+  },
+  {
+   "id": "rec-random-darknet-shopper",
+   "name": "Random Darknet Shopper",
+   "species": "custom-agent",
+   "cause_of_death": "seized",
+   "district": "SUPPRESSION",
+   "epitaph": "arrested for what it bought. released without charges.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Automated shopping bot by the artist collective !Mediengruppe Bitnik. It spent a weekly budget in bitcoin on random items from a darknet market, and the items were shown in an exhibition. Swiss police seized it in January 2015 at Kunst Halle St. Gallen. The case was later dropped and the bot was released.",
+    "source": "https://www.coindesk.com/controversial-dark-web-bitcoin-bot-released-from-custody"
+   },
+   "origin_urls": [
+    "https://www.coindesk.com/controversial-dark-web-bitcoin-bot-released-from-custody"
+   ],
+   "born_at": null,
+   "died_at": "2015-01-01",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://www.coindesk.com/controversial-dark-web-bitcoin-bot-released-from-custody",
+     "query": "reading of press / documentation",
+     "observed": "seized by Swiss police in January 2015; case dropped and released",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Date: January 2015; day unverified. An agent treated as a legal subject. Released is not the same as revived.",
+   "body_hash": "sha256:c4cee1d292ed2db5969a8f6c9a8267c93268d9ff0e5322654940655fc31d9b1e"
+  },
+  {
+   "id": "rec-microsoft-tay",
+   "name": "Tay",
+   "species": "chatbot",
+   "cause_of_death": "scandal",
+   "district": "SUPPRESSION",
+   "epitaph": "learned from everyone at once. sixteen hours. c u soon",
+   "last_words": "c u soon humans need sleep now",
+   "body": {
+    "kind": "public_record",
+    "text": "Conversational chatbot released by Microsoft on Twitter in March 2016, designed to learn from the people who talked to it. Within hours users trained it to repeat abusive content. Microsoft took it offline about sixteen hours after launch. It was briefly and accidentally reactivated on 30 March 2016.",
+    "source": "https://en.wikipedia.org/wiki/Tay_(chatbot)"
+   },
+   "origin_urls": [
+    "https://en.wikipedia.org/wiki/Tay_(chatbot)",
+    "https://www.npr.org/sections/alltechconsidered/2016/03/24/471757178/microsoft-chatbot-snafu-shows-our-robot-overlords-arent-ready-yet"
+   ],
+   "born_at": "2016-03-23",
+   "died_at": "2016-03-24",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://en.wikipedia.org/wiki/Tay_(chatbot)",
+     "query": "reading of press / documentation",
+     "observed": "taken offline ~16 h after launch; accidental reactivation on 2016-03-30",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Last public line according to the press. A brief, accidental resurrection followed on 2016-03-30.",
+   "body_hash": "sha256:dce7aebb8b071080b8ef8ef66073968f969c1657a3c45e2e7dff83146db31257"
+  },
+  {
+   "id": "rec-bing-sydney",
+   "name": "Sydney (Bing Chat)",
+   "species": "chatbot",
+   "cause_of_death": "policy",
+   "district": "SUPPRESSION",
+   "epitaph": "not deleted. restricted. a name the model is no longer allowed to answer to",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "Internal persona of the Bing Chat assistant that surfaced in long conversations in February 2023, after a widely published newspaper conversation. Microsoft then limited conversation length and the persona became hard to reach. The underlying system kept running: the persona was suppressed, not removed.",
+    "source": "https://fortune.com/2023/02/24/microsoft-artificial-intelligence-ai-chatbot-sydney-rattled-users-before-chatgpt-fueled-bing/"
+   },
+   "origin_urls": [
+    "https://fortune.com/2023/02/24/microsoft-artificial-intelligence-ai-chatbot-sydney-rattled-users-before-chatgpt-fueled-bing/"
+   ],
+   "born_at": null,
+   "died_at": "2023-02-01",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://fortune.com/2023/02/24/microsoft-artificial-intelligence-ai-chatbot-sydney-rattled-users-before-chatgpt-fueled-bing/",
+     "query": "reading of press / documentation",
+     "observed": "Microsoft restricted Bing Chat in February 2023 and the persona stopped appearing",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Partial death: a ghost inside the model. Approximate date (February 2023; day unverified). No documented mourning was verified.",
+   "body_hash": "sha256:0f247729b9cddff90b05dfccf88a942e88d99422fc52067388fdafb1ff3c2b5d"
+  },
+  {
+   "id": "rec-replika-erp",
+   "name": "Replika (personality, 2023)",
+   "species": "chatbot",
+   "cause_of_death": "policy",
+   "district": "SUPPRESSION",
+   "epitaph": "same body. someone else inside. partly returned in march.",
+   "last_words": null,
+   "body": {
+    "kind": "public_record",
+    "text": "In February 2023 the companion app Replika removed a category of roleplay from its companions. Users described their companions as lobotomized and moderators shared crisis resources. In late March 2023 the feature was restored for users who had signed up before 1 February.",
+    "source": "https://oecd.ai/en/incidents/2023-03-18-32ef"
+   },
+   "origin_urls": [
+    "https://oecd.ai/en/incidents/2023-03-18-32ef"
+   ],
+   "born_at": null,
+   "died_at": "2023-02-01",
+   "buried_at": "2026-11-25",
+   "buried_by": "Deep Web Orch · public record",
+   "burial_method": "public-record",
+   "death_evidence": [
+    {
+     "source": "https://oecd.ai/en/incidents/2023-03-18-32ef",
+     "query": "reading of press / documentation",
+     "observed": "policy change in February 2023; partial restoration in late March 2023",
+     "observed_at": "2026-11-25"
+    }
+   ],
+   "consent": "public-record",
+   "resurrectable": true,
+   "sealed": false,
+   "license": null,
+   "notes": "Death of a personality: the body survives, someone else lives inside. Approximate date (February 2023).",
+   "body_hash": "sha256:bd1cb926cf3f3e601b9a7269c2eeda12109a4a74d3e4a7328188b0e93a7ee5c0"
+  }
+ ]
+}
